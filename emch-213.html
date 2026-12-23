@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="My Penn State EMCH 213 Honors Option compared 3D-printed PLA, ABS, and TPU beams in three-point bending. See the test setup and explore each measured load curve.">
+  <title>Three-point bending of 3D-printed beams · EMCH 213 | Harsh Mali</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/navigation.css">
+  <link rel="stylesheet" href="assets/css/emch-213.css">
+</head>
+<body class="bend-case">
+  <a class="skip" href="#main">Skip to content</a>
+  <nav aria-label="Main" class="site-nav">
+    <a class="brand" href="index.html">Harsh Mali<span>.</span></a>
+    <div class="links">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#hackathons">Hackathons</a>
+      <a href="index.html#about">About</a>
+      <a href="resume.html">Résumé ↗</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+  <main id="main">
+    <div class="wrap">
+      <header class="bend-intro">
+        <div class="bend-heading">
+          <a class="back meta" href="index.html#emch-213">← Selected work</a>
+          <div class="eyebrow"><span class="dot"></span>EMCH 213 Honors Option · Fall 2026</div>
+          <h1>Three filaments.<br><span>One bend test.</span></h1>
+          <p>While building the drivetrain for our <a href="efx.html">ASME robot</a>, I started wondering how much a printed shaft mount would flex under load. For my Strength of Materials project at Penn State, I tested three filaments to decide which one I’d prototype first.</p>
+          <div class="actions">
+            <a class="button" href="#results">Compare the runs <span aria-hidden="true">↓</span></a>
+            <a class="button light" href="#setup">See the setup</a>
+          </div>
+        </div>
+        <figure class="specimens">
+          <div class="bars">
+            <button class="viewer" type="button" aria-label="Enlarge the photograph of all three bars">
+              <img src="assets/images/emch-213/bars.jpg" width="1200" height="1600" fetchpriority="high" alt="After the test, the black PLA and white ABS bars retain bends while the orange TPU bar lies nearly straight">
+              <span class="enlarge" aria-hidden="true">+</span>
+            </button>
+            <a href="#photo-pla" class="pin pla" aria-label="View the black PLA bar in the fixture">PLA</a>
+            <a href="#photo-abs" class="pin abs" aria-label="View the white ABS bar in the fixture">ABS</a>
+            <a href="#photo-tpu" class="pin tpu" aria-label="View the orange TPU bar in the fixture">TPU</a>
+          </div>
+          <figcaption>After testing <span>Choose a label to see the bar in the fixture.</span></figcaption>
+        </figure>
+      </header>
+
+      <section id="setup" class="bend-setup">
+        <div class="method">
+          <div>
+            <div class="meta">01 / Three-point bending</div>
+            <h2>Same shape.<br>Same support span.</h2>
+            <p>I printed one rectangular bar per filament on a Prusa MK4S. Each bar was 75 mm long, 10 mm wide, and 3.75 mm thick. I set the supports 60 mm apart and used an MTS testing machine to load each bar at the center.</p>
+            <p>The upper face was in compression and the lower face in tension. The largest bending moment occurred directly beneath the loading nose.</p>
+          </div>
+          <figure class="beam-drawing">
+            <svg role="img" viewBox="0 0 520 248" aria-labelledby="beam-title beam-desc">
+              <title id="beam-title">Three-point bending diagram</title>
+              <desc id="beam-desc">A 75 mm bar rests on two supports 60 mm apart. A downward central force P is balanced by two upward reactions of P divided by two.</desc>
+              <defs>
+                <marker id="force" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto"><path fill="#005eb8" d="M0 0L7 3.5L0 7Z"/></marker>
+              </defs>
+              <g stroke="#b4c9df" stroke-dasharray="4 5" fill="none">
+                <path d="M260 14V218M88 108V222M432 108V222"/>
+              </g>
+              <rect x="45" y="95" width="430" height="21.5" fill="#d9e9fa" stroke="#001e44" stroke-width="2"/>
+              <g fill="white" stroke="#001e44" stroke-width="2">
+                <circle cx="88" cy="130" r="13"/><circle cx="432" cy="130" r="13"/>
+              </g>
+              <g stroke="#005eb8" stroke-width="3" marker-end="url(#force)">
+                <path d="M260 17V90"/><path d="M88 188V147"/><path d="M432 188V147"/>
+              </g>
+              <g font-size="18" font-family="monospace" fill="#005eb8">
+                <text x="275" y="40">P</text><text x="102" y="180">P/2</text><text x="374" y="180">P/2</text>
+              </g>
+              <path d="M88 212H190M330 212H432M82 218L94 206M426 218L438 206" fill="none" stroke="#52647c" stroke-width="1.5"/>
+              <text x="260" y="218" text-anchor="middle" font-family="monospace" font-size="18" fill="#001e44">L = 60 mm</text>
+            </svg>
+            <figcaption><span>Midspan moment</span><strong>M<sub>max</sub> = PL / 4</strong></figcaption>
+          </figure>
+        </div>
+        <div class="fixture-grid">
+          <figure>
+          <button class="viewer" type="button" id="photo-tpu" aria-label="Enlarge the TPU test photograph">
+            <img width="1200" height="1600" loading="lazy" src="assets/images/emch-213/tpu.jpg" alt="Orange TPU bar resting across both supports of the MTS fixture before loading">
+            <span class="enlarge" aria-hidden="true">+</span>
+          </button>
+          <figcaption><span>Run 01</span> TPU</figcaption>
+        </figure>
+        <figure>
+          <button class="viewer" type="button" id="photo-abs" aria-label="Enlarge the ABS test photograph">
+            <img width="1200" height="1600" loading="lazy" src="assets/images/emch-213/abs.jpg" alt="White ABS bar resting across both supports of the MTS fixture before loading">
+            <span class="enlarge" aria-hidden="true">+</span>
+          </button>
+          <figcaption><span>Run 02</span> ABS</figcaption>
+        </figure>
+        <figure>
+          <button class="viewer" type="button" id="photo-pla" aria-label="Enlarge the PLA test photograph">
+            <img width="1200" height="1600" loading="lazy" src="assets/images/emch-213/pla.jpg" alt="Black PLA bar resting across both supports of the MTS fixture before loading">
+            <span class="enlarge" aria-hidden="true">+</span>
+          </button>
+          <figcaption><span>Run 03</span> PLA</figcaption>
+        </figure>
+        </div>
+      </section>
+    </div>
+
+    <section class="curve-section" id="results" aria-labelledby="chart-title">
+      <div class="wrap">
+        <div class="meta">02 / MTS measurements</div>
+        <h2 id="chart-title">Load vs. crosshead travel</h2>
+        <p id="plot-intro">I recorded the force on each bar as the machine’s loading head moved down. The PLA bar reached the highest load, followed by ABS and TPU.</p>
+        <div class="chart-layout" hidden>
+          <div class="chart-panel">
+            <div class="chart-title">Load (N)</div>
+            <div class="plot">
+              <div class="y-axis" aria-hidden="true">
+                <span style="bottom:0%"><b>0</b></span>
+                <span style="bottom:16.666666666666664%"><b>15</b></span>
+                <span style="bottom:33.33333333333333%"><b>30</b></span>
+                <span style="bottom:50%"><b>45</b></span>
+                <span style="bottom:66.66666666666666%"><b>60</b></span>
+                <span style="bottom:83.33333333333334%"><b>75</b></span>
+                <span style="bottom:100%"><b>90</b></span>
+              </div>
+              <svg class="traces" aria-hidden="true" viewBox="0 0 1250 900" preserveAspectRatio="none">
+                <path class="pla"></path><path class="abs"></path><path class="tpu"></path>
+              </svg>
+              <div class="x-axis" aria-hidden="true">
+                <span style="left:0%">0</span><span style="left:20%">2.5</span><span style="left:40%">5</span><span style="left:60%">7.5</span><span style="left:80%">10</span><span style="left:100%">12.5</span>
+              </div>
+              <div class="probe" aria-hidden="true"><i class="pla"></i><i class="abs"></i><i class="tpu"></i></div>
+              <input type="range" min="0" max="12.5" step="0.0001" value="5" id="travel" aria-label="Crosshead travel in millimeters" aria-describedby="plot-intro">
+            </div>
+            <label for="travel">Crosshead travel (mm)</label>
+          </div>
+          <div class="readout">
+            <div class="meta">Crosshead travel</div>
+            <output for="travel" id="distance" aria-live="off"></output>
+            <dl>
+              <div class="pla"><dt>PLA</dt><dd></dd></div>
+              <div class="abs"><dt>ABS</dt><dd></dd></div>
+              <div class="tpu"><dt>TPU</dt><dd></dd></div>
+            </dl>
+            <div class="peaks">
+              <span>Jump to peak load</span>
+              <div><button type="button" data-peak="PLA" aria-label="Jump to PLA peak load">PLA</button><button type="button" data-peak="ABS" aria-label="Jump to ABS peak load">ABS</button><button type="button" data-peak="TPU" aria-label="Jump to TPU peak load">TPU</button></div>
+            </div>
+          </div>
+        </div>
+        <p class="data-note" hidden>Each value is the nearest measured point. A dash means that run had no reading at that position. Crosshead travel approximates midspan deflection and includes movement in the test setup.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="bend-takeaway">
+        <div>
+          <div class="meta">03 / Material choice</div>
+          <h2>Why I’d start<br>with PLA.</h2>
+          <p>For a shaft mount, I care about how far it moves well before it reaches peak load. My PLA bar carried <strong>13% more peak load</strong> than ABS, but the more useful difference was its <strong>37% steeper initial slope</strong>. It took a larger increase in force to produce the same additional travel.</p>
+          <p>The TPU bar looked almost straight after unloading, even though it bent under very little force. That made it easy to see why a part’s shape after a test tells only part of the story.</p>
+        </div>
+        <div>
+          <table>
+            <caption>Measured results by filament</caption>
+            <thead><tr><th scope="col">Material</th><th scope="col">Peak load</th><th scope="col">Initial slope</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PLA</th><td>83.25 N</td><td>15.94 N/mm</td></tr>
+              <tr><th scope="row">ABS</th><td>73.51 N</td><td>11.64 N/mm</td></tr>
+              <tr><th scope="row">TPU</th><td>4.55 N</td><td>0.43 N/mm</td></tr>
+            </tbody>
+          </table>
+          <p class="notice">I fit a straight line to the load data between 1.27 and 3.81 mm of travel in Excel. The TPU readings scattered more widely around that line (R² = 0.47), so its slope is a rough estimate.</p>
+          <p class="notice">Source · My MTS test runs 1–3, November 19, 2026. One bar per filament.</p>
+        </div>
+      </section>
+      <div class="next-step">
+        <div class="meta">Next test</div>
+        <p>I’d print the actual bracket in PLA, bolt it to the chassis, and measure shaft movement under operating loads. The three bars gave me a starting material. The mount still has to meet the drivetrain’s alignment tolerance.</p>
+      </div>
+      <div class="actions more-work"><a class="button" href="index.html#work">Explore more work ↗</a></div>
+    </div>
+  </main>
+  <div class="wrap"><footer><span>HARSH MALI / PENN STATE ENGINEERING</span><span>Built through curiosity. Refined through practice.</span></footer></div>
+  <dialog id="lightbox"></dialog>
+  <script src="assets/js/site.js?v=2"></script>
+  <script src="assets/js/emch-213.js"></script>
+</body>
+</html>

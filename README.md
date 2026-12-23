@@ -11,6 +11,7 @@ I’m a mechanical engineering student in Penn State’s Schreyer Honors College
 | [ASME EFx robotics](https://maliharsh.github.io/harshmali_portfolio/efx.html) | How I led manufacturing and assembly for a remotely operated waste-collection robot, with drivetrain CAD, build photos, and the competition course. Our team placed third nationally. The [electronics notes](https://maliharsh.github.io/harshmali_portfolio/efx-electronics.html) explain how the mechanical subsystems connect to the team’s controls and power architecture. |
 | [Additive manufacturing research](https://maliharsh.github.io/harshmali_portfolio/research.html) | How I used Python and high-speed synchrotron X-ray imaging to study spatter and melt-pool behavior during laser powder bed fusion. The page includes raw and processed videos, annotated frames, and the co-authored paper on bronze and stainless steel. It also introduces my thesis work on the geometry of 3D-printed sand-casting molds. |
 | [Reaction Wheel Balance Controller](https://maliharsh.github.io/harshmali_portfolio/reaction-wheel.html) | A single-axis balancing prototype that uses an Arduino, an MPU6050 IMU, and a motor-driven reaction wheel. The case study walks through sensing, feedback, and controller tuning. The [technical documentation](https://maliharsh.github.io/harshmali_portfolio/reaction-wheel-docs.html) includes a CAD viewer, reference model downloads, wiring diagrams, and illustrative firmware. |
+| [Three-point bending · EMCH 213 Honors Option](https://maliharsh.github.io/harshmali_portfolio/emch-213.html) | I compared PLA, ABS, and TPU for a robot bracket. Explore my original test photos and the measured load at each crosshead position for all three bars. |
 | [Prism at HackPSU](https://maliharsh.github.io/harshmali_portfolio/prism.html) | A team-built research discovery tool that expands searches across 18 languages and ranks papers by meaning and keyword relevance. The case study explains how the app retrieves papers, displays the evidence for a match, and compares coverage across languages. |
 
 The [experience page](https://maliharsh.github.io/harshmali_portfolio/resume.html) also covers my work on Nittany Rocket Labs payload electronics and my role mentoring students interested in undergraduate research.
@@ -18,7 +19,7 @@ The [experience page](https://maliharsh.github.io/harshmali_portfolio/resume.htm
 ## Repository layout
 
 - Root HTML files contain the home page, résumé, and project case studies. Their paths match the public GitHub Pages URLs.
-- `assets/css/` and `assets/js/` contain the shared stylesheet, image lightbox, and interactive CAD viewer.
+- `assets/css/` and `assets/js/` contain shared styles, project navigation, photo viewer, interactive bending curves, and CAD viewer.
 - `assets/images/` contains photographs, screenshots, diagrams, and video posters.
 - `assets/video/` contains the original and browser-ready research clips.
 - `assets/reaction-wheel/` contains the CAD models, reference mesh, Arduino example, component planning sheet, and control notes.

@@ -29,7 +29,11 @@
 }
 .assembly {position:relative;cursor:grab;border-radius:14px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .assembly:active {cursor:grabbing}
-.assembly svg {display:block;width:100%;height:auto;pointer-events:none;overflow:visible}
+.assembly {aspect-ratio:670/465}
+.assembly canvas,.assembly svg {display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;background:transparent}
+.wheel-shadow {position:absolute;transform:translate(-50%,-50%);pointer-events:none;background:radial-gradient(ellipse,rgba(5,31,69,.24),rgba(5,31,69,.095) 44%,transparent 70%)}
+.assembly[data-inspect] svg g {opacity:.22}
+.assembly[data-inspect=motor] #lead-motor,.assembly[data-inspect=frame] #lead-frame,.assembly[data-inspect=wheel] #lead-wheel {opacity:1}
 #drag-tip {position:absolute;bottom:5%;right:4%;color:#365573;font-size:13px;display:flex;gap:8px;align-items:center;pointer-events:none}
 .model-info {position:absolute;inset:3% 3% auto auto;background:white;width:34px;height:34px;border:1px solid #b5c9df;border-radius:50%;font:italic bold 18px Georgia,serif;color:#175893}
 .model-info:hover {background:var(--blue);color:white}
@@ -133,10 +137,6 @@
 [data-part=motor] {left:10%;top:17%}
 [data-part=wheel] {left:64%;top:6%}
 [data-part=frame] {left:90%;top:78%}
-.assembly :is(#rear,#front,#spin,#wheel-support,#axis) {transition:opacity .35s}
-.assembly[data-inspect=wheel] :is(#rear,#front,#wheel-support,#axis),
-.assembly[data-inspect=motor] :is(#front,#spin),
-.assembly[data-inspect=frame] :is(#rear,#axis,#spin) {opacity:.26}
 #part-note {position:absolute;z-index:1;max-width:340px;left:50%;bottom:3%;translate:-50% 0;width:96%;padding:16px 22px 17px;background:white;border:1px solid #c6dbf3;box-shadow:0 12px 38px #001e4433;border-radius:12px;animation:lift-in .3s var(--motion)}
 .assembly[data-inspect=frame]+.part-labels #part-note {top:13%;bottom:auto;left:34%;width:68%}
 #part-note strong {font:600 20px var(--display);letter-spacing:-.03em}

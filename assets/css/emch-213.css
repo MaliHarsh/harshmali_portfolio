@@ -178,3 +178,98 @@
 @media (prefers-reduced-motion:reduce) {
   .bend-case .viewer:hover img {scale: none}
 }
+/* Explore the five sheets without leaving the test. */
+#results [hidden],#workbook [hidden] {display:none!important}
+.plot-tools,.views,#focus-tpu,.source-download,#open-sheet,.sheet-choices,.sheet-foot,#row-nav,#row-nav label {display:flex;align-items:center}
+.plot-tools,.source-download,.sheet-foot {justify-content:space-between;gap:14px;flex-wrap:wrap}
+.plot-tools {margin:26px 0 18px}
+.plot-tools button,.sheet-choices button {border:0;background:none;border-radius:24px;font-size:14px;font-weight:500;line-height:1.4;padding:11px 20px;transition:background .25s,color .25s}
+.views {padding:4px;border:1px solid #6486ac;border-radius:40px;gap:3px}
+.views button:hover,#focus-tpu:hover {background:#ffffff24}
+.views button[aria-pressed=true],#focus-tpu[aria-pressed=true] {color:var(--ink);background:white}
+#focus-tpu {gap:8px;border:1px solid #98bce4}
+#focus-tpu[aria-pressed=true] svg {display:none}
+#results .chart-layout {margin-top:0}
+.tpu-only :is(.pla,.abs) {display:none}
+.tpu-only .readout dl {display:block}
+.tpu-only .readout dl div.tpu {flex-direction:row;align-items:center}
+#open-sheet {border:1px solid white;background:white;gap:10px;font-weight:600;font-size:14px;padding:12px 15px;width:100%;margin-top:20px;color:var(--ink);border-radius:5px;justify-content:center;transition:background .25s}
+#open-sheet:hover {background:#cfe7ff}
+#open-sheet span {margin-left:auto}
+.source-download {border-top:1px solid #ffffff38;margin-top:20px;padding-top:20px;font-size:14px}
+.source-download span {font:12px/1.5 monospace;color:#bed1ea}
+#workbook {width:910px}
+#workbook .dialog-head h2 {font-size:27px}
+#workbook .round {font-size:23px}
+.sheet-reader {display:flex;flex-direction:column;max-height:90vh;max-height:90dvh}
+.sheet-choices {padding:14px 24px;gap:7px;border-bottom:1px solid var(--line)}
+.sheet-choices button {padding:10px 17px;background:#f1f6fb}
+.sheet-choices button:hover {background:#dbeafa}
+.sheet-choices button[aria-pressed=true] {color:white;background:var(--ink)}
+.sheet-page {overflow:auto;padding:0 26px 14px;overscroll-behavior:contain}
+#sheet-hint {max-width:100%;font-size:14px;color:var(--muted);margin:16px 0}
+.sheet-foot {font-size:14px;padding:15px 26px;border-top:1px solid var(--line);background:#f6f9fc}
+.sheet-foot span {font:12px monospace}
+.sheet-foot a {font-weight:600}
+#workbook table {font-size:14px;line-height:1.4}
+#workbook :is(th,td) {padding:14px 12px;vertical-align:middle}
+.data-grid {overflow-x:auto;overscroll-behavior-x:contain}
+.data-grid tbody tr:hover {background:#f1f6fb}
+#workbook .raw-data :is(th,td) {padding:6px 10px;white-space:nowrap}
+#workbook .raw-data th[scope=row] {position:sticky;left:0;background:#f0f6fc}
+.raw-data tbody tr {cursor:pointer}
+.raw-data th button {border:none;color:#004c9f;padding:5px 6px;background:none;font-size:14px}
+#workbook .raw-data tr.chosen, #workbook .raw-data tr.chosen th {background:#d9eaff}
+#workbook .raw-data tr:hover {background:#c3e0ff}
+#row-nav {gap:12px;font-size:14px;margin-top:18px}
+#row-nav label {gap:6px}
+#row-nav button,#row-nav input {border:1px solid #b5cce5;border-radius:5px;padding:8px 13px;font:inherit}
+#row-nav button:hover:not(:disabled) {background:#e8f2ff}
+#row-nav button:disabled {opacity:.4;cursor:default}
+#row-nav input {width:85px;color:var(--ink)}
+#row-peak {margin-left:auto}
+@media(max-width:800px){
+ #open-sheet {grid-column:1/-1;margin-top:14px}
+ .plot-tools {margin:18px 0}
+ .plot-tools button {font-size:13px;padding:10px 13px}
+ .sheet-choices {padding:12px;gap:4px;flex-wrap:wrap}
+ .sheet-choices button {padding:8px 12px;font-size:13px}
+ .sheet-page {padding:0 12px 10px}
+ .sheet-foot {padding:13px;gap:8px;font-size:13px}
+ #workbook :is(th,td) {padding:10px 7px}
+ #row-nav {gap:6px}
+ #results .chart-layout {gap:18px}
+}
+@media(max-width:560px){
+ .bend-case #results {padding:30px 0 36px}
+ #chart-title {font-size:clamp(26px,7.5vw,36px)}
+ .bend-case #plot-intro {font-size:14px;line-height:1.5;margin-bottom:12px}
+ .plot-tools {gap:9px;margin:13px 0}
+ .views {width:100%;padding:3px;gap:0;justify-content:space-between}
+ .views button {padding:10px 5px;font-size:clamp(11px,3vw,13px);flex:auto}
+ #focus-tpu {font-size:12px;padding:8px 12px}
+ #focus-tpu svg {width:16px}
+ #results .plot {height:clamp(160px,47vw,235px)}
+ .chart-panel label {margin-top:31px;font-size:12px}
+ .chart-panel {padding:11px 16px}
+ .readout dl {margin:2px 0 12px}
+ .readout dl div {padding:6px 0}
+ .peaks button {padding:8px}
+ #workbook[open] {max-width:calc(100vw - 14px);max-height:96dvh}
+ #workbook .dialog-head {padding:10px 12px}
+ #workbook .dialog-head h2 {font-size:22px}
+ .sheet-reader {max-height:94dvh}
+ .sheet-choices {display:grid;grid-template-columns:repeat(6,1fr);padding:8px}
+ .sheet-choices button {grid-column:span 2;padding:8px 4px;font-size:12px}
+ .sheet-choices button:nth-child(-n+2) {grid-column:span 3}
+ #workbook :is(th,td) {padding:12px 4px;font-size:12px}
+ #workbook .raw-data :is(th,td) {padding:5px 7px}
+ #workbook .raw-data th button {font-size:12px;padding:6px 4px}
+ #sheet-hint {font-size:12px;line-height:1.5;margin:10px 0}
+ #row-nav {margin-top:10px;font-size:12px;gap:4px;flex-wrap:wrap}
+ #row-nav input {width:56px}
+ #row-nav button,#row-nav input {padding:8px 6px}
+ #row-nav button:not(#row-peak) {width:34px}
+ .sheet-foot span {font-size:11px}
+ .sheet-foot a {font-size:12px}
+}
